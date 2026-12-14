@@ -1,0 +1,9 @@
+{
+  "name": "notes-app",
+  "version": "1.0.0",
+  "description": "A simple command-line notes app built with Node.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
